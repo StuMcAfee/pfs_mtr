@@ -1,0 +1,26 @@
+roi,mask_voxels_template_grid,template_voxel_size_mm,volume_mm3,approx_voxels_at_1.33mm_acquisition,mask_type
+Amyg_BLA_l,2342,0.737,939.3,399.3,binary
+Amyg_BLA_r,2058,0.737,825.4,350.8,binary
+Amyg_CM_l,1278,0.737,512.6,217.9,binary
+Amyg_CM_r,1496,0.737,600.0,255.0,binary
+HThal_lat_l,536,0.737,215.0,91.4,binary
+HThal_lat_r,615,0.737,246.7,104.8,binary
+HThal_med_l,920,0.737,369.0,156.8,binary
+HThal_med_r,859,0.737,344.5,146.4,binary
+LC_l,40,0.737,16.0,6.8,binary
+LC_r,42,0.737,16.8,7.2,binary
+PBN_lat_l,197,0.737,79.0,33.6,binary
+PBN_lat_r,187,0.737,75.0,31.9,binary
+PBN_med_l,170,0.737,68.2,29.0,binary
+PBN_med_r,181,0.737,72.6,30.9,binary
+RN_l,978,0.737,392.2,166.7,binary
+RN_r,731,0.737,293.2,124.6,binary
+SN_l,1896,0.737,760.4,323.2,binary
+SN_r,1652,0.737,662.6,281.6,binary
+Thal_DNT_l,658,0.737,263.9,112.2,binary
+Thal_DNT_r,662,0.737,265.5,112.9,binary
+Thal_SMA_l,4066,0.737,1630.8,693.2,probabilistic (all nonzero voxels used)
+Thal_SMA_r,4901,0.737,1965.6,835.5,probabilistic (all nonzero voxels used)
+vPAG,592,0.737,237.4,100.9,binary
+VTA_l,1037,0.737,415.9,176.8,binary
+VTA_r,992,0.737,397.9,169.1,binary
